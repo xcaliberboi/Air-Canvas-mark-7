@@ -1,0 +1,10 @@
+[project]
+name = "computer-vision"
+version = "0.1.0"
+description = "Air Canvas // MARK VII: Spatial AR mid-air canvas with holographic palm palette, AutoShape recognition, 3D orbit, bimanual zoom/pan, and neon laser shaders"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "mediapipe>=0.10.14",
+    "opencv-python>=4.13.0.92",
+]
